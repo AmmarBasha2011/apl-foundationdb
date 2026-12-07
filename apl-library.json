@@ -1,0 +1,20 @@
+{
+  "name": "foundationdb",
+  "package": "foundationdb",
+  "version": "1.0.0",
+  "title": "مكتبة foundationdb — مكتبة fdb للغة APL للغة APL",
+  "description": "مكتبة fdb للغة APL. كلمات عربية للغة APL تلف حزمة fdb.",
+  "entry": "foundationdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "foundationdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "foundationdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-foundationdb"
+}
